@@ -2,13 +2,13 @@
 
 ## Governance, Risk, and Compliance (GRC)
 
-### GRC 104: GlobalSync Inc. Compliance Crisis
+### GRC 104: Compliance Frameworks and Legal Requirements
 
 ---
 
-## Student / Assessment Details
+# GlobalSync Inc. Compliance Crisis
 
-| Student / Assessment Details | Information |
+| Student Details | Information |
 |---|---|
 | Student name | Hilda Odein Joshua-Jack |
 | Registration number | C11/26/CGRCE/17247 |
